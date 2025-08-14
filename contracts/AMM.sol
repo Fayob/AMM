@@ -84,7 +84,7 @@ contract AMM {
 
     _update(
       token0.balanceOf(address(this)), 
-      token1.balanceOf(address(this)),
+      token1.balanceOf(address(this))
       );
   }
 
